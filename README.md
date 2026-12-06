@@ -1,176 +1,78 @@
-# 👩🏻‍💻 Natan Rodrigo
+<div align="center">
 
-**`Desenvolvedora FullStack`**
+<img src="./assets/header.svg" alt="Natan Rodrigo — Projetista Pleno, projetos de automação" width="100%"/>
 
-Full Stack Developer, 23 years old, residing in Curvelo, Minas Gerais. Currently pursuing a Bachelor's degree in Computer Science at Centro Universitário Una – Sete Lagoas campus. Proficient in the end-to-end development of software applications, encompassing both front-end and back-end components, with a strong emphasis on delivering efficient, scalable, and innovative technological solutions.
+<a href="https://github.com/NatanRodrigo">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3200&pause=900&color=73EFF7&center=true&vCenter=true&width=760&height=40&lines=%3E+CUIDO+E+EXECUTO+PROJETOS+DE+AUTOMA%C3%87%C3%83O;%3E+FULL-STACK%3A+JAVA+%E2%80%A2+C%23+%E2%80%A2+REACT+%E2%80%A2+PYTHON;%3E+CARREGANDO+PR%C3%93XIMA+FASE..." alt="Digitando..."/>
+</a>
 
-<p align="left">
-    <a href="">
-        <img 
-            alt="" 
-            title="" 
-            src=""
-        />
-    </a>
-    <a href="">
-        <img 
-            alt="" 
-            title="" 
-            src=""
-        />
-    </a> 
-    <a href="https://github.com/NatanRodrigo">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/NatanRodrigo?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/NatanRodrigo?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/NatanRodrigo?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
+<a href="https://www.linkedin.com/in/natan-rodrigo-faria-vaz-4bbb711a8/"><img src="https://img.shields.io/badge/LinkedIn-PLAYER_2%3F_CONECTE--SE-41a6f6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1c2c" alt="LinkedIn"/></a> <a href="https://github.com/NatanRodrigo?tab=followers"><img src="https://img.shields.io/github/followers/NatanRodrigo?style=for-the-badge&logo=github&label=SEGUIDORES&labelColor=1a1c2c&color=a7f070" alt="Seguidores"/></a> <img src="https://komarev.com/ghpvc/?username=NatanRodrigo&label=MOEDAS+INSERIDAS&color=ffcd75&style=for-the-badge" alt="Visitas"/>
 
----
+<br/><br/>
 
-### 🤖 Linguagens e Tecnologias
+<img src="./assets/player.svg" alt="Player 1 — status" width="100%"/>
 
-<img 
-    align="left" 
-    alt="HTML"
-    title="HTML" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS" 
-    title="CSS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="TypeScript"
-    title="TypeScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="React"
-    title="React" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Bootstrap"
-    title="Bootstrap" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Tailwind" 
-    title="Tailwind"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="SASS" 
-    title="SASS"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="PHP" 
-    title="PHP"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Laravel" 
-    title="Laravel"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JQuery" 
-    title="JQuery"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git" 
-    title="Git"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
+</div>
+
+<img src="./assets/sec-quest.svg" alt="Quest log" width="100%"/>
+
+```diff
++ [MISSÃO ATUAL]  Projetista Pleno @ Ambev — Sete Lagoas/MG
++                 Cuido e executo projetos de automação, do papel à operação.
+! [SIDE QUEST]    Desenvolvimento full-stack: Java/Spring, C#/.NET, React e Python.
+! [SIDE QUEST]    Robôs e scripts que automatizam o trabalho repetitivo.
+# [TREINAMENTO]   Ciência da Computação — Centro Universitário Una.
+- [SPAWN POINT]   Curvelo/MG.
+```
+
+<img src="./assets/sec-inventario.svg" alt="Inventário" width="100%"/>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,java,spring,cs,dotnet,js,ts,react,nextjs,nodejs,html&perline=11" alt="Skills 1"/>
+<br/>
+<img src="https://skillicons.dev/icons?i=css,tailwind,sass,bootstrap,php,laravel,unity,git,github,vscode,windows&perline=11" alt="Skills 2"/>
+
+</div>
+
+<img src="./assets/sec-fases.svg" alt="Fases concluídas" width="100%"/>
+
+| STAGE | FASE | TIPO | ARMA |
+|:---:|---|---|---|
+| `01` | [**Kaizen — Gestão de Manutenção**](https://github.com/NatanRodrigo/Kaizen-Gestao-de-Manutencao-Alta-Performance) | Sistema de manutenção (PCM) | Spring + React |
+| `02` | [**Robô de e-mail automático**](https://github.com/NatanRodrigo/rob-_email_automatico_python) | Automação | Python |
+| `03` | [**Automação para limpar e-mails**](https://github.com/NatanRodrigo/automacao_para_apagar_email_python) | Automação | Python |
+| `04` | [**Jogo FPS / 3ª pessoa**](https://github.com/NatanRodrigo/jogo-fps-terceira-pessoa) | Game dev (protótipo) | C# + Unity |
+| `05` | [**ArqTool — calculadora de serviços**](https://github.com/NatanRodrigo/arqtool-calculadora-de-servicos) | Ferramenta web | JavaScript |
+| `06` | [**Chat em tempo real**](https://github.com/NatanRodrigo/chat_em_temporeal) | Web / tempo real | JavaScript |
+
+<img src="./assets/sec-scores.svg" alt="High scores" width="100%"/>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/NatanRodrigo/NatanRodrigo/output/scores.svg" alt="High scores do GitHub" width="100%"/>
+<br/>
+<img src="https://streak-stats.demolab.com?user=NatanRodrigo&locale=pt_BR&background=1A1C2C&border=3B5DC9&ring=EF7D57&fire=FFCD75&currStreakNum=F4F4F4&sideNums=F4F4F4&currStreakLabel=73EFF7&sideLabels=73EFF7&dates=94B0C2&stroke=333C57&border_radius=0" alt="Sequência de contribuições"/>
+
+</div>
+
+<img src="./assets/sec-boss.svg" alt="Boss fight diária" width="100%"/>
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NatanRodrigo/NatanRodrigo/output/pacman-contribution-graph-dark.svg">
+  <img alt="Pac-Man comendo as contribuições" src="https://raw.githubusercontent.com/NatanRodrigo/NatanRodrigo/output/pacman-contribution-graph.svg" width="100%">
+</picture>
+
+<img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/NatanRodrigo/NatanRodrigo/output/github-contribution-grid-snake-retro.svg" width="100%">
+
+</div>
 
 <br/>
-<br/>
 
-### 📊 Estatísticas
+<a href="https://www.linkedin.com/in/natan-rodrigo-faria-vaz-4bbb711a8/">
+  <img src="./assets/footer.svg" alt="Game over? Continue? Vamos conectar no LinkedIn" width="100%"/>
+</a>
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=NatanRodrigo&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
-  />
-
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=NatanRodrigo&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
-
-</p>
+<!-- Os SVGs de assets/ são gerados por tools/gerar_svgs.py: edite a seção CONFIG e rode o script. -->
