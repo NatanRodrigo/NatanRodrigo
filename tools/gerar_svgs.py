@@ -512,7 +512,8 @@ def coletar_stats(usuario: str) -> dict:
             "estrelas": sum(r["stargazers_count"] for r in repos),
         }
     total = sum(langs.values()) or 1
-    st["langs"] = [(k, v / total) for k, v in sorted(langs.items(), key=lambda kv: -kv[1])[:6]]
+    ordem = sorted(langs.items(), key=lambda kv: -kv[1])
+    st["langs"] = [(k, v / total) for k, v in ordem if v / total >= 0.01][:6]  # esconde < 1%
     return st
 
 
