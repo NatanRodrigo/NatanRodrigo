@@ -6,7 +6,7 @@
   <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3200&pause=900&color=73EFF7&center=true&vCenter=true&width=760&height=40&lines=%3E+CUIDO+E+EXECUTO+PROJETOS+DE+AUTOMA%C3%87%C3%83O;%3E+FULL-STACK%3A+JAVA+%E2%80%A2+C%23+%E2%80%A2+REACT+%E2%80%A2+PYTHON;%3E+CARREGANDO+PR%C3%93XIMA+FASE..." alt="Digitando..."/>
 </a>
 
-<a href="https://www.linkedin.com/in/natan-rodrigo-faria-vaz-4bbb711a8/"><img src="https://img.shields.io/badge/LinkedIn-PLAYER_2%3F_CONECTE--SE-41a6f6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1c2c" alt="LinkedIn"/></a> <a href="https://github.com/NatanRodrigo?tab=followers"><img src="https://img.shields.io/github/followers/NatanRodrigo?style=for-the-badge&logo=github&label=SEGUIDORES&labelColor=1a1c2c&color=a7f070" alt="Seguidores"/></a> <img src="https://komarev.com/ghpvc/?username=NatanRodrigo&label=MOEDAS+INSERIDAS&color=ffcd75&style=for-the-badge" alt="Visitas"/>
+<a href="https://natanrodrigo.github.io"><img src="https://img.shields.io/badge/PORTF%C3%93LIO-%E2%96%B6_PRESS_START-ff4fd8?style=for-the-badge&labelColor=1a1c2c" alt="Portfólio"/></a> <a href="https://www.linkedin.com/in/natan-rodrigo-faria-vaz-4bbb711a8/"><img src="https://img.shields.io/badge/LinkedIn-PLAYER_2%3F_CONECTE--SE-41a6f6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1c2c" alt="LinkedIn"/></a> <a href="https://github.com/NatanRodrigo?tab=followers"><img src="https://img.shields.io/github/followers/NatanRodrigo?style=for-the-badge&logo=github&label=SEGUIDORES&labelColor=1a1c2c&color=a7f070" alt="Seguidores"/></a> <img src="https://komarev.com/ghpvc/?username=NatanRodrigo&label=MOEDAS+INSERIDAS&color=ffcd75&style=for-the-badge" alt="Visitas"/>
 
 <br/><br/>
 
@@ -74,5 +74,7 @@
 <a href="https://www.linkedin.com/in/natan-rodrigo-faria-vaz-4bbb711a8/">
   <img src="./assets/footer.svg" alt="Game over? Continue? Vamos conectar no LinkedIn" width="100%"/>
 </a>
+
+<p align="center"><a href="https://natanrodrigo.github.io"><b>▶ Conheça meu portfólio: natanrodrigo.github.io</b></a></p>
 
 <!-- Os SVGs de assets/ são gerados por tools/gerar_svgs.py: edite a seção CONFIG e rode o script. -->
